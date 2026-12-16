@@ -39,7 +39,7 @@ Status: Completed
 ## Dashboard Preview
 
 ### Dashboard – Top Section
-![Excel Dashboard Top](excel-dashboard-top.png)
+![Excel Dashboard Top](excel-deshboard-top.png)
 
 ### Dashboard – Bottom Section
-![Excel Dashboard Bottom](excel-dashboard-bottom.png)
+![Excel Dashboard Bottom](excel-deshboard-bottom.png)
