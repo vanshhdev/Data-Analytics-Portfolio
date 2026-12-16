@@ -35,3 +35,11 @@ Through this project, I practiced transforming raw sales data into meaningful in
 
 Project Type: Data Analytics Practice Project
 Status: Completed
+
+## Dashboard Preview
+
+### Dashboard – Top Section
+![Excel Dashboard Top](excel-dashboard-top.png)
+
+### Dashboard – Bottom Section
+![Excel Dashboard Bottom](excel-dashboard-bottom.png)
