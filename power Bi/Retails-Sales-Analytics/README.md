@@ -77,3 +77,12 @@ Key Learning Outcomes
 - Writing DAX measures
 - Creating business-focused dashboards
 - Converting data into actionable insights
+
+
+## Dashboard Preview
+
+### Dashboard – Top Section
+![Retails-Sales-Dashboard-1](Retails-Sales-Deshboard-1.png)
+
+### Dashboard – Bottom Section
+![Excel Dashboard Bottom](excel-deshboard-bottom.png)
