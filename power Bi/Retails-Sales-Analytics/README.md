@@ -81,8 +81,14 @@ Key Learning Outcomes
 
 ## Dashboard Preview
 
-### Dashboard – Top Section
-![Retails-Sales-Dashboard-1](Retails-Sales-Deshboard-1.png)
+### Dashboard – 
+![Retail-Sales-Deshboard-1](Retail-Sales-Deshboard-1.png)
 
-### Dashboard – Bottom Section
-![Excel Dashboard Bottom](excel-deshboard-bottom.png)
+### Dashboard – 
+![Retail-Sales-Deshboard-2](Retail-Sales-Deshboard-2.png)
+
+### Dashboard – 
+![Retail-Sales-Deshboard-3](Retail-Sales-Deshboard-3.png)
+
+### Dashboard – 
+![Retail-Sales-Deshboard-4](Retail-Sales-Deshboard-4.png)
