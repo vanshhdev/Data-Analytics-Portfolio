@@ -43,5 +43,5 @@ Learning Outcomes
 - Analyzing sales performance and trends
 
 ### Dashboard – 
-![Retail-Sales-Deshboard-1](Sales Performance Dashboard.png)
+![Sales Performance Dashboard](Sales Performance Dashboard.png)
 
